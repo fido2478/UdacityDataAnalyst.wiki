@@ -40,11 +40,11 @@ To make postcodes consistent and correct, the audit code was added in the follow
     if is_postcode(tag): #match “addr:postcode”
        m = pc_type_re2.search(tag_at_v)
        if m: # if there is ‘-’
-           tag_at_v=tag_at_v[:5] # 95004-9610 --> 95004
+           tag_at_v=tag_at_v[:5] # 95004-9610 -> 95004
        else:
            m = pc_type_re1.search(tag_at_v)
            if m: # if there are alphabets
-               tag_at_v=tag_at_v[len(tag_at_v)-5:] #"411 Cole Rd, Aromas, CA 95004"-->95004
+               tag_at_v=tag_at_v[len(tag_at_v)-5:]#"411 Cole Rd, Aromas, CA 95004"->95004
 
 leading to:
 * 95023-9685 → 95023
