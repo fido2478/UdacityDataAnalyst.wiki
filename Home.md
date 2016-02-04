@@ -1,1 +1,5 @@
-Welcome to the UdacityDataAnalyst wiki!
+Wiki Map is as follows
+* P1: Statistics
+* P2: Intro to Data Science - NYC Subway Dataset
+* P3: Wrangling data with MongoDB - Open Street Map
+
