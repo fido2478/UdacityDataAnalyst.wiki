@@ -53,16 +53,10 @@ t=(Xd-u0)sdn, where n is difference sample size. So, t-score is approximately 8.
 16. http://stattrek.com/m/statistics/dictionary.aspx?definition=parameter
 17. https://en.m.wikipedia.org/wiki/Validity_(statistics)
 18. https://en.m.wikipedia.org/wiki/Construct_validity
-19. http://support.minitab.com/en­us/minitab/17/topic­library/basic­statistics­and-
-graphs/hypothesis­tests/basics/null­and­alternative­hypotheses/
-20. http://support.minitab.com/en­us/minitab/17/topic­library/basic­statistics­and-
-graphs/hypothesis­tests/basics/what­is­a­hypothesis­test/
+19. http://support.minitab.com/en­us/minitab/17/topic­library/basic­statistics­and-graphs/hypothesis­tests/basics/null­and­alternative­hypotheses/
+20. http://support.minitab.com/en­us/minitab/17/topic­library/basic­statistics­and-graphs/hypothesis­tests/basics/what­is­a­hypothesis­test/
 21. http://www.statisticshowto.com/when­to­use­a­t­score­vs­z­score/
-22. http://support.minitab.com/en­us/minitab/17/topic­library/basic­statistics­and-
-graphs/hypothesis­tests/tests­of­means/types­of­t­tests/
-23. http://support.minitab.com/en­us/minitab/17/topic­library/basic­statistics­and-
-graphs/hypothesis­tests/basics/directional­and­nondirectional­hypotheses/
-24. http://support.minitab.com/en­us/minitab/17/topic­library/basic­statistics­and-
-graphs/hypothesis­tests/basics/what­is­a­critical­value/
-25. https://en.wikipedia.org/wiki/Student%27s_t­test#Unpaired_and_paired_two-
-sample_t­tests
+22. http://support.minitab.com/en­us/minitab/17/topic­library/basic­statistics­and-graphs/hypothesis­tests/tests­of­means/types­of­t­tests/
+23. http://support.minitab.com/en­us/minitab/17/topic­library/basic­statistics­and-graphs/hypothesis­tests/basics/directional­and­nondirectional­hypotheses/
+24. http://support.minitab.com/en­us/minitab/17/topic­library/basic­statistics­and-graphs/hypothesis­tests/basics/what­is­a­critical­value/
+25. https://en.wikipedia.org/wiki/Student%27s_t­test#Unpaired_and_paired_two-sample_t­tests
