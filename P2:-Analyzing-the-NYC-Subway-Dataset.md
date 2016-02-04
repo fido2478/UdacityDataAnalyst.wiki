@@ -92,3 +92,19 @@ Dataset, Analysis, such as the linear regression model or statistical test.
 * We have only a single month of MTA data, which cannot be represented on effects of seasonality, as ridership is affected.
 * Since the Mann-Whitney U test used for this project is a non-parametric test, it is less powerful than parametric tests. In other words, it doesn’t take the shape of distributions into account, and  if there is really a difference between two groups, it is less likely to find it.
 
+### Reference
+1. http://pandas.pydata.org/pandas­docs/stable/generated/pandas.DataFrame.html
+2. strip(“0”) http://stackoverflow.com/questions/13142347/how­to­remove­leading­and-
+trailing­zeros­in­a­string­python
+3. index http://stackoverflow.com/questions/522563/accessing­the­index­in­python­for-
+loops
+4. pandasql count http://www.r­bloggers.com/turning­data­into­awesome­with­sqldf­and-
+pandasql/
+5. statistic http://docs.scipy.org/doc/scipy/reference/stats.html
+6. dummy http://pandas.pydata.org/pandas-
+docs/stable/generated/pandas.get_dummies.html
+7. r squared http://blog.minitab.com/blog/adventures­in­statistics/regression­analysis­how-
+do­i­interpret­r­squared­and­assess­the­goodness­of­fit
+8. visualization:histogram http://pandas.pydata.org/pandas-
+docs/stable/visualization.html#histograms
+9. ggplot https://pypi.python.org/pypi/ggplot/
